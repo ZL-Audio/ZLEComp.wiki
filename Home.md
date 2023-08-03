@@ -40,7 +40,7 @@ Welcome to the ZLEComp wiki! If you have not downloaded ZLEComp, [download it](h
 flowchart TB
 
 B1 --> C[Dry Signal] --> Y(Out Gain) --> Z[Main OUT]
-A1[Main IN] --> B1(Lookahead) --> one --> M[Main Signal] --> three --> I[Wet Signal] --> Y
+A1[Main IN] --> B1(Lookahead) --> one --> M[Resized Main Buffer] --> three --> I[Wet Signal] --> Y
 A2[Side IN] --> B2(Side Gain) --> one
   subgraph one[Resize]
     direction LR
@@ -54,7 +54,7 @@ A2[Side IN] --> B2(Side Gain) --> one
     direction LR
      D3(Segment Pop) --> C3(Down Sampling)
   end
-  one --Side--> two
+  one --> S[Resized Side Buffer] --> two
   two --Gain--> three
 A0[Aux IN] -. External? .->A2
 A1 -.Internal?.-> A2
