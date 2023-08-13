@@ -39,7 +39,7 @@ Welcome to the ZLEComp wiki! If you have not downloaded ZLEComp, [download it](h
 ```mermaid
 flowchart TB
 
-B1 --> C[Dry Signal] --> Y(Out Gain) --> Z[Main OUT]
+B1 --> CL(Latency Compensation) --> C[Dry Signal] --> Y(Out Gain) --> Z[Main OUT]
 A1[Main IN] --> B1(Lookahead) --> one --> M[Resized Main Buffer] --> three --> I[Wet Signal] --> Y
 A2[Side IN] --> B2(Side Gain) --> one
   subgraph one[Resize]
