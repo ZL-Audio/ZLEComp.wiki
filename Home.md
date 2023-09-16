@@ -2,6 +2,9 @@ Welcome to the ZLEComp wiki! If you have not downloaded ZLEComp, [download it](h
 
 # Usages
 
+
+- `Style`: the structure style of the compressor
+- `Bypass`: whether bypasses the compressor effect, can be used to switch on/off without clips
 - Output
   - `Out Gain (dB)`: the amount of gain applied to the output signal
   - `Mix (%)`: the percent of wet(compressed) signal
@@ -48,7 +51,7 @@ A2[Side IN] --> B2(Side Gain) --> one
   end
   subgraph two[Gain Calculator]
     direction LR
-    E(RMS Tracker) --> F(Computer) --> G(Detector)
+    E(Tracker, Computer and Detector)
   end
   subgraph three[Resize]
     direction LR
